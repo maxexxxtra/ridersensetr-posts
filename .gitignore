@@ -1,0 +1,4 @@
+*.png
+slides.html
+_sheet_*
+__pycache__/
